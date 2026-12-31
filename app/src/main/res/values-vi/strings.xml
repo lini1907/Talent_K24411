@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Talent Hub K24411</string>
+    <string name="str_home_subtitle">Chọn một công cụ để bắt đầu</string>
+    <string name="str_calculator_application">Máy tính bỏ túi</string>
+    <string name="str_amount_tax_app">Thuế thu nhập</string>
+    <string name="str_simple_math_app">Phép tính nhanh</string>
+    <string name="str_simple_product_app">Sản phẩm</string>
+    <string name="str_category_app">Danh mục</string>
+    <string name="str_salary">Lương tháng</string>
+    <string name="str_salary_net">Lương thực nhận</string>
+    <string name="str_tax_simple">Thuế cơ bản</string>
+    <string name="str_tax_full_topping">Thuế đầy đủ</string>
+    <string name="str_tax_amount">Số thuế phải nộp</string>
+    <string name="str_not_calculated">Chưa tính</string>
+    <string name="str_close">Đóng</string>
+    <string name="str_ask_for_close">Bạn muốn đóng màn hình này?</string>
+    <string name="str_say_yes">Có</string>
+    <string name="str_say_no">Không</string>
+    <string name="str_number_a">Số A</string>
+    <string name="str_number_b">Số B</string>
+    <string name="str_result">Kết quả</string>
+    <string name="str_product_name">Tên sản phẩm</string>
+    <string name="str_insert_product">Thêm sản phẩm</string>
+    <string name="str_login_welcome">Xin chào\ntrở lại</string>
+    <string name="str_login_prompt">Đăng nhập để tiếp tục</string>
+    <string name="str_username">Tên đăng nhập</string>
+    <string name="str_password">Mật khẩu</string>
+    <string name="str_forgot_password">Quên mật khẩu?</string>
+    <string name="str_login">Đăng nhập</string>
+    <string name="str_login_success">Đăng nhập thành công</string>
+    <string name="str_login_invalid">Sai tên đăng nhập hoặc mật khẩu</string>
+    <string name="str_bmi_title">Kiểm tra BMI</string>
+    <string name="str_weight">Cân nặng (kg)</string>
+    <string name="str_height">Chiều cao (cm)</string>
+    <string name="str_calculate">Tính BMI</string>
+    <string name="str_bmi_score">Chỉ số BMI của bạn</string>
+    <string name="str_bmi_missing">Hãy nhập cả cân nặng và chiều cao</string>
+    <string name="str_bmi_positive">Cân nặng và chiều cao phải lớn hơn 0</string>
+    <string name="str_bmi_invalid">Hãy nhập số hợp lệ</string>
+    <string name="str_bmi_underweight">Thiếu cân</string>
+    <string name="str_bmi_normal">Bình thường</string>
+    <string name="str_bmi_overweight">Thừa cân</string>
+    <string name="str_bmi_obese">Béo phì</string>
+    <string name="str_error_divide_by_zero">Không thể chia cho 0</string>
+    <string name="str_error_negative_root">Số âm không có căn bậc hai</string>
+    <string name="str_error_overflow">Số quá lớn</string>
+    <string name="str_memory_value">M = %1$s</string>
+    <string name="str_memory_empty">Bộ nhớ đang trống</string>
+    <string name="str_key_mc">Xóa bộ nhớ</string>
+    <string name="str_key_mr">Lấy số trong bộ nhớ</string>
+    <string name="str_key_mplus">Cộng vào bộ nhớ</string>
+    <string name="str_key_mminus">Trừ khỏi bộ nhớ</string>
+    <string name="str_key_ms">Lưu vào bộ nhớ</string>
+    <string name="str_key_m">Xem bộ nhớ</string>
+    <string name="str_key_percent">Phần trăm</string>
+    <string name="str_key_ce">Xóa số đang nhập</string>
+    <string name="str_key_c">Xóa tất cả</string>
+    <string name="str_key_del">Xóa lùi</string>
+    <string name="str_key_reciprocal">Nghịch đảo</string>
+    <string name="str_key_square">Bình phương</string>
+    <string name="str_key_sqrt">Căn bậc hai</string>
+    <string name="str_key_div">Chia</string>
+    <string name="str_key_mul">Nhân</string>
+    <string name="str_key_minus">Trừ</string>
+    <string name="str_key_plus">Cộng</string>
+    <string name="str_key_sign">Đổi dấu</string>
+    <string name="str_key_decimal">Dấu thập phân</string>
+    <string name="str_key_equal">Bằng</string>
+    <string-array name="arr_product">
+        <item>Cocacola</item>
+        <item>Pepsi</item>
+        <item>AQuafina</item>
+        <item>Sting</item>
+        <item>7-Up</item>
+        <item>Red Bull</item>
+        <item>Lavie</item>
+        <item>Black Chicken</item>
+        <item>Soup</item>
+    </string-array>
+</resources>

@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".CalculatorActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_margin="4dp"
+            android:layout_weight="2.2"
+            android:background="@drawable/bg_panel"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:baselineAligned="true"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txtMemory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:maxLines="1"
+                    android:textColor="@color/brand_accent"
+                    android:textSize="15sp"
+                    tools:text="M = 8" />
+
+                <TextView
+                    android:id="@+id/txtHistory"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:ellipsize="start"
+                    android:gravity="end"
+                    android:singleLine="true"
+                    android:textColor="@color/panel_label"
+                    android:textSize="18sp"
+                    tools:text="7 + 3 =" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtFormula"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:accessibilityLiveRegion="polite"
+                android:autoSizeMaxTextSize="48sp"
+                android:autoSizeMinTextSize="18sp"
+                android:autoSizeTextType="uniform"
+                android:gravity="end|bottom"
+                android:text="0"
+                android:textColor="@color/panel_text" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/txtMC"
+                style="@style/App.MemoryKey"
+                android:contentDescription="@string/str_key_mc"
+                android:onClick="processMemory"
+                android:text="MC" />
+
+            <TextView
+                android:id="@+id/txtMR"
+                style="@style/App.MemoryKey"
+                android:contentDescription="@string/str_key_mr"
+                android:onClick="processMemory"
+                android:text="MR" />
+
+            <TextView
+                android:id="@+id/txtMPlus"
+                style="@style/App.MemoryKey"
+                android:contentDescription="@string/str_key_mplus"
+                android:onClick="processMemory"
+                android:text="M+" />
+
+            <TextView
+                android:id="@+id/txtMMinus"
+                style="@style/App.MemoryKey"
+                android:contentDescription="@string/str_key_mminus"
+                android:onClick="processMemory"
+                android:text="M-" />
+
+            <TextView
+                android:id="@+id/txtMS"
+                style="@style/App.MemoryKey"
+                android:contentDescription="@string/str_key_ms"
+                android:onClick="processMemory"
+                android:text="MS" />
+
+            <TextView
+                android:id="@+id/txtM"
+                style="@style/App.MemoryKey"
+                android:contentDescription="@string/str_key_m"
+                android:onClick="processMemory"
+                android:text="M" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPercent"
+                style="@style/App.Key.Function"
+                android:contentDescription="@string/str_key_percent"
+                android:onClick="processFunction"
+                android:text="%" />
+
+            <Button
+                android:id="@+id/btnCE"
+                style="@style/App.Key.Function"
+                android:contentDescription="@string/str_key_ce"
+                android:onClick="clearEntry"
+                android:text="CE" />
+
+            <Button
+                android:id="@+id/btnC"
+                style="@style/App.Key.Function"
+                android:onClick="clearData"
+                android:contentDescription="@string/str_key_c"
+                android:text="C" />
+
+            <Button
+                android:id="@+id/btnDel"
+                style="@style/App.Key.Function"
+                android:onClick="backDel"
+                android:contentDescription="@string/str_key_del"
+                android:text="⌫" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn1_x"
+                style="@style/App.Key.Function"
+                android:contentDescription="@string/str_key_reciprocal"
+                android:onClick="processFunction"
+                android:text="1/x" />
+
+            <Button
+                android:id="@+id/btn_x_2"
+                style="@style/App.Key.Function"
+                android:contentDescription="@string/str_key_square"
+                android:onClick="processFunction"
+                android:text="x²" />
+
+            <Button
+                android:id="@+id/btn_sqrt"
+                style="@style/App.Key.Function"
+                android:contentDescription="@string/str_key_sqrt"
+                android:onClick="processFunction"
+                android:text="√" />
+
+            <Button
+                android:id="@+id/btnDiv"
+                style="@style/App.Key.Operator"
+                android:contentDescription="@string/str_key_div"
+                android:onClick="inputOperator"
+                android:text="÷" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn7"
+                style="@style/App.Key"
+                android:onClick="inputData"
+                android:text="7" />
+
+            <Button
+                android:id="@+id/btn8"
+                style="@style/App.Key"
+                android:onClick="inputData"
+                android:text="8" />
+
+            <Button
+                android:id="@+id/btn9"
+                style="@style/App.Key"
+                android:onClick="inputData"
+                android:text="9" />
+
+            <Button
+                android:id="@+id/btnMul"
+                style="@style/App.Key.Operator"
+                android:contentDescription="@string/str_key_mul"
+                android:onClick="inputOperator"
+                android:text="×" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn4"
+                style="@style/App.Key"
+                android:onClick="inputData"
+                android:text="4" />
+
+            <Button
+                android:id="@+id/btn5"
+                style="@style/App.Key"
+                android:onClick="inputData"
+                android:text="5" />
+
+            <Button
+                android:id="@+id/btn6"
+                style="@style/App.Key"
+                android:onClick="inputData"
+                android:text="6" />
+
+            <Button
+                android:id="@+id/btnMinus"
+                style="@style/App.Key.Operator"
+                android:contentDescription="@string/str_key_minus"
+                android:onClick="inputOperator"
+                android:text="-" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn1"
+                style="@style/App.Key"
+                android:onClick="inputData"
+                android:text="1" />
+
+            <Button
+                android:id="@+id/btn2"
+                style="@style/App.Key"
+                android:onClick="inputData"
+                android:text="2" />
+
+            <Button
+                android:id="@+id/btn3"
+                style="@style/App.Key"
+                android:onClick="inputData"
+                android:text="3" />
+
+            <Button
+                android:id="@+id/btnPlus"
+                style="@style/App.Key.Operator"
+                android:contentDescription="@string/str_key_plus"
+                android:onClick="inputOperator"
+                android:text="+" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSign"
+                style="@style/App.Key"
+                android:contentDescription="@string/str_key_sign"
+                android:onClick="processFunction"
+                android:text="+/-" />
+
+            <Button
+                android:id="@+id/btnZero"
+                style="@style/App.Key"
+                android:onClick="inputData"
+                android:text="0" />
+
+            <Button
+                android:id="@+id/btnDecimal"
+                style="@style/App.Key"
+                android:contentDescription="@string/str_key_decimal"
+                android:onClick="inputDecimal"
+                android:text="." />
+
+            <Button
+                android:id="@+id/btnEqual"
+                style="@style/App.Key.Equal"
+                android:contentDescription="@string/str_key_equal"
+                android:onClick="processEqual"
+                android:text="=" />
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>

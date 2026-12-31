@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#0F5C4D</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_soft">#D3EBE4</color>
+    <color name="brand_on_primary_soft">#0A3F35</color>
+    <color name="brand_accent">#F2A93B</color>
+    <color name="brand_on_accent">#2B1B00</color>
+    <color name="app_background">#EFF5F3</color>
+    <color name="app_surface">#FFFFFF</color>
+    <color name="text_primary">#16302A</color>
+    <color name="text_secondary">#56706A</color>
+    <color name="outline">#B5CAC4</color>
+    <color name="panel_background">#12342D</color>
+    <color name="panel_text">#F4FBF8</color>
+    <color name="panel_label">#A5CCC1</color>
+    <color name="bmi_underweight">#1F6FB2</color>
+    <color name="bmi_normal">#1E7F4F</color>
+    <color name="bmi_overweight">#A85F00</color>
+    <color name="bmi_obese">#B83227</color>
+</resources>

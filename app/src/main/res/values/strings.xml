@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Talent Hub K24411</string>
+    <string name="str_home_subtitle">Pick a tool to get started</string>
+    <string name="str_calculator_application">Pocket Calculator</string>
+    <string name="str_amount_tax_app">Income Tax</string>
+    <string name="str_simple_math_app">Quick Math</string>
+    <string name="str_simple_product_app">Products</string>
+    <string name="str_category_app">Categories</string>
+    <string name="str_salary">Monthly salary</string>
+    <string name="str_salary_net">Net salary</string>
+    <string name="str_tax_simple">Simple tax</string>
+    <string name="str_tax_full_topping">Full tax</string>
+    <string name="str_tax_amount">Tax amount</string>
+    <string name="str_not_calculated">Not calculated</string>
+    <string name="str_close">Close</string>
+    <string name="str_ask_for_close">Close this screen?</string>
+    <string name="str_say_yes">Yes</string>
+    <string name="str_say_no">No</string>
+    <string name="str_number_a">Number A</string>
+    <string name="str_number_b">Number B</string>
+    <string name="str_result">Result</string>
+    <string name="str_product_name">Product name</string>
+    <string name="str_insert_product">Add product</string>
+    <string name="str_login_welcome">Hello\nagain</string>
+    <string name="str_login_prompt">Sign in to continue</string>
+    <string name="str_username">Username</string>
+    <string name="str_password">Password</string>
+    <string name="str_forgot_password">Forgot password?</string>
+    <string name="str_login">Sign in</string>
+    <string name="str_login_success">Signed in</string>
+    <string name="str_login_invalid">Wrong username or password</string>
+    <string name="str_bmi_title">BMI Check</string>
+    <string name="str_weight">Weight (kg)</string>
+    <string name="str_height">Height (cm)</string>
+    <string name="str_calculate">Calculate BMI</string>
+    <string name="str_bmi_score">Your BMI</string>
+    <string name="str_bmi_missing">Enter both weight and height</string>
+    <string name="str_bmi_positive">Weight and height must be greater than 0</string>
+    <string name="str_bmi_invalid">Enter valid numbers</string>
+    <string name="str_bmi_underweight">Underweight</string>
+    <string name="str_bmi_normal">Normal</string>
+    <string name="str_bmi_overweight">Overweight</string>
+    <string name="str_bmi_obese">Obese</string>
+    <string name="str_error_divide_by_zero">Cannot divide by zero</string>
+    <string name="str_error_negative_root">No square root of a negative number</string>
+    <string name="str_error_overflow">Number too large</string>
+    <string name="str_memory_value">M = %1$s</string>
+    <string name="str_memory_empty">Memory is empty</string>
+    <string name="str_key_mc">Clear memory</string>
+    <string name="str_key_mr">Recall memory</string>
+    <string name="str_key_mplus">Add to memory</string>
+    <string name="str_key_mminus">Subtract from memory</string>
+    <string name="str_key_ms">Store in memory</string>
+    <string name="str_key_m">Show memory</string>
+    <string name="str_key_percent">Percent</string>
+    <string name="str_key_ce">Clear entry</string>
+    <string name="str_key_c">Clear all</string>
+    <string name="str_key_del">Delete</string>
+    <string name="str_key_reciprocal">Reciprocal</string>
+    <string name="str_key_square">Square</string>
+    <string name="str_key_sqrt">Square root</string>
+    <string name="str_key_div">Divide</string>
+    <string name="str_key_mul">Multiply</string>
+    <string name="str_key_minus">Minus</string>
+    <string name="str_key_plus">Plus</string>
+    <string name="str_key_sign">Change sign</string>
+    <string name="str_key_decimal">Decimal point</string>
+    <string name="str_key_equal">Equals</string>
+    <string-array name="arr_product">
+        <item>Cocacola</item>
+        <item>Pepsi</item>
+        <item>AQuafina</item>
+        <item>Sting</item>
+        <item>7-Up</item>
+        <item>Red Bull</item>
+        <item>Lavie</item>
+        <item>Black Chicken</item>
+        <item>Soup</item>
+    </string-array>
+</resources>
