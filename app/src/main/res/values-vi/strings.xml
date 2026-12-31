@@ -67,6 +67,35 @@
     <string name="str_key_sign">Đổi dấu</string>
     <string name="str_key_decimal">Dấu thập phân</string>
     <string name="str_key_equal">Bằng</string>
+    <string name="str_money">%1$,d VNĐ</string>
+    <string name="str_salary_hint">Ví dụ 80 hoặc 80000000</string>
+    <string name="str_salary_note">Số nhỏ hơn 1000 được hiểu là triệu đồng.</string>
+    <string name="str_salary_invalid">Hãy nhập lương lớn hơn 0</string>
+    <string name="str_dependants">Số người phụ thuộc</string>
+    <string name="str_add_dependant">Thêm người phụ thuộc</string>
+    <string name="str_remove_dependant">Bớt người phụ thuộc</string>
+    <string name="str_has_insurance">Có đóng bảo hiểm bắt buộc (10,5%)</string>
+    <string name="str_social_insurance">BHXH (8%)</string>
+    <string name="str_health_insurance">BHYT (1,5%)</string>
+    <string name="str_unemployment_insurance">BHTN (1%)</string>
+    <string name="str_personal_deduction">Giảm trừ bản thân</string>
+    <string name="str_dependant_deduction">Giảm trừ phụ thuộc</string>
+    <string name="str_taxable_income">Thu nhập tính thuế</string>
+    <string name="str_tax_detail">Thuế theo từng bậc</string>
+    <string name="str_taxable_line">Thu nhập tính thuế: %1$,d VNĐ</string>
+    <string name="str_bracket_line">Bậc %1$d (%2$s), %3$d%%: %4$,d VNĐ</string>
+    <string name="str_total_tax_line">Tổng thuế: %1$,d VNĐ</string>
+    <string name="str_no_tax">Không phải nộp thuế.</string>
+    <string name="str_reset">Nhập lại</string>
+    <string name="str_ask_for_reset">Xóa lương đã nhập và kết quả?</string>
+    <string name="str_ok">OK</string>
+    <string-array name="arr_tax_bracket">
+        <item>đến 10 triệu</item>
+        <item>trên 10 đến 30 triệu</item>
+        <item>trên 30 đến 60 triệu</item>
+        <item>trên 60 đến 100 triệu</item>
+        <item>trên 100 triệu</item>
+    </string-array>
     <string-array name="arr_product">
         <item>Cocacola</item>
         <item>Pepsi</item>

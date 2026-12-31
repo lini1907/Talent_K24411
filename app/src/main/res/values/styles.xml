@@ -109,4 +109,30 @@
         <item name="android:textSize">15sp</item>
         <item name="android:textStyle">bold</item>
     </style>
+
+    <!-- Round - and + buttons -->
+    <style name="App.Button.Step" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textSize">22sp</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <!-- Rows of the full tax table -->
+    <style name="App.DetailLabel" parent="">
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:textColor">@color/panel_label</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="App.DetailValue" parent="App.DetailLabel">
+        <item name="android:gravity">end</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:textColor">@color/panel_text</item>
+    </style>
 </resources>

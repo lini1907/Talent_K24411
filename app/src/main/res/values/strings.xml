@@ -67,6 +67,35 @@
     <string name="str_key_sign">Change sign</string>
     <string name="str_key_decimal">Decimal point</string>
     <string name="str_key_equal">Equals</string>
+    <string name="str_money">%1$,d VNĐ</string>
+    <string name="str_salary_hint">For example 80 or 80000000</string>
+    <string name="str_salary_note">Numbers below 1000 are read as millions of VNĐ.</string>
+    <string name="str_salary_invalid">Enter a salary greater than 0</string>
+    <string name="str_dependants">Dependants</string>
+    <string name="str_add_dependant">Add a dependant</string>
+    <string name="str_remove_dependant">Remove a dependant</string>
+    <string name="str_has_insurance">Pays compulsory insurance (10.5%)</string>
+    <string name="str_social_insurance">Social insurance (8%)</string>
+    <string name="str_health_insurance">Health insurance (1.5%)</string>
+    <string name="str_unemployment_insurance">Unemployment ins. (1%)</string>
+    <string name="str_personal_deduction">Personal deduction</string>
+    <string name="str_dependant_deduction">Dependant deduction</string>
+    <string name="str_taxable_income">Taxable income</string>
+    <string name="str_tax_detail">Tax by bracket</string>
+    <string name="str_taxable_line">Taxable income: %1$,d VNĐ</string>
+    <string name="str_bracket_line">Bracket %1$d (%2$s), %3$d%%: %4$,d VNĐ</string>
+    <string name="str_total_tax_line">Total tax: %1$,d VNĐ</string>
+    <string name="str_no_tax">No tax to pay.</string>
+    <string name="str_reset">Clear</string>
+    <string name="str_ask_for_reset">Clear the salary and the result?</string>
+    <string name="str_ok">OK</string>
+    <string-array name="arr_tax_bracket">
+        <item>up to 10 million</item>
+        <item>over 10 to 30 million</item>
+        <item>over 30 to 60 million</item>
+        <item>over 60 to 100 million</item>
+        <item>over 100 million</item>
+    </string-array>
     <string-array name="arr_product">
         <item>Cocacola</item>
         <item>Pepsi</item>
